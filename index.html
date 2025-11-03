@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fraggle Rock Adventure</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Header -->
+        <header class="game-header">
+            <h1>🎵 Fraggle Rock Adventure 🎵</h1>
+            <div class="character-info">
+                <span id="current-character">Select a Fraggle</span>
+            </div>
+        </header>
+
+        <!-- Character Selection Screen -->
+        <div id="character-select" class="screen active">
+            <h2>Choose Your Fraggle!</h2>
+            <div class="character-grid">
+                <div class="character-card" data-character="gobo">
+                    <div class="character-avatar gobo">🧡</div>
+                    <h3>Gobo</h3>
+                    <p>The adventurous explorer who loves Uncle Matt's postcards</p>
+                </div>
+                <div class="character-card" data-character="red">
+                    <div class="character-avatar red">❤️</div>
+                    <h3>Red</h3>
+                    <p>The athletic daredevil who loves swimming and sports</p>
+                </div>
+                <div class="character-card" data-character="mokey">
+                    <div class="character-avatar mokey">💜</div>
+                    <h3>Mokey</h3>
+                    <p>The artistic dreamer who paints and communes with nature</p>
+                </div>
+                <div class="character-card" data-character="wembley">
+                    <div class="character-avatar wembley">💛</div>
+                    <h3>Wembley</h3>
+                    <p>The indecisive friend who works for the Trash Heap</p>
+                </div>
+                <div class="character-card" data-character="boober">
+                    <div class="character-avatar boober">💚</div>
+                    <h3>Boober</h3>
+                    <p>The cautious worrier who loves cooking and laundry</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Game Screen -->
+        <div id="game-screen" class="screen">
+            <div class="game-layout">
+                <!-- Left Sidebar - Inventory & Stats -->
+                <aside class="sidebar">
+                    <div class="inventory-panel">
+                        <h3>🎒 Inventory</h3>
+                        <div id="inventory-list" class="inventory-list">
+                            <p class="empty-message">Your inventory is empty</p>
+                        </div>
+                    </div>
+                    <div class="stats-panel">
+                        <h3>📊 Stats</h3>
+                        <div id="stats-list">
+                            <p>Locations Visited: <span id="locations-visited">0</span></p>
+                            <p>Items Found: <span id="items-found">0</span></p>
+                            <p>Radishes Collected: <span id="radishes">0</span></p>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Main Content Area -->
+                <main class="main-content">
+                    <div class="location-header">
+                        <h2 id="location-name">Fraggle Rock</h2>
+                        <div class="location-icon" id="location-icon">🏔️</div>
+                    </div>
+                    
+                    <div class="location-description" id="location-description">
+                        Welcome to Fraggle Rock!
+                    </div>
+
+                    <div class="location-actions" id="location-actions">
+                        <!-- Dynamic action buttons will appear here -->
+                    </div>
+
+                    <div class="navigation-panel">
+                        <h3>🗺️ Where would you like to go?</h3>
+                        <div id="navigation-buttons" class="navigation-buttons">
+                            <!-- Dynamic navigation buttons will appear here -->
+                        </div>
+                    </div>
+
+                    <div class="characters-present" id="characters-present">
+                        <!-- Characters in current location will appear here -->
+                    </div>
+                </main>
+            </div>
+        </div>
+
+        <!-- Message Modal -->
+        <div id="message-modal" class="modal">
+            <div class="modal-content">
+                <h3 id="modal-title">Message</h3>
+                <p id="modal-text"></p>
+                <button id="modal-close" class="btn btn-primary">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
